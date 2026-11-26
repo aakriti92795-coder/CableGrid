@@ -1,0 +1,7 @@
+node_modules/
+db/*.sqlite
+db/*.sqlite-*
+gen/
+mta_archives/
+*.mtar
+.DS_Store

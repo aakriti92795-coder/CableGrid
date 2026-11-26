@@ -1,0 +1,35 @@
+{
+  "xsappname": "cableguard",
+  "tenant-mode": "dedicated",
+  "description": "CableGuard – role model for the 7 BRD stakeholder roles",
+  "scopes": [
+    { "name": "$XSAPPNAME.IncidentCoordinator", "description": "Incident Coordinator" },
+    { "name": "$XSAPPNAME.CableOwner", "description": "Cable Owner / Telecom Operator" },
+    { "name": "$XSAPPNAME.VesselOperator", "description": "Repair Vessel Operator" },
+    { "name": "$XSAPPNAME.InventoryManager", "description": "Equipment & Inventory Manager" },
+    { "name": "$XSAPPNAME.PortCoordinator", "description": "Port & Shipyard Coordinator" },
+    { "name": "$XSAPPNAME.PermitCoordinator", "description": "Government / Permit Coordinator" },
+    { "name": "$XSAPPNAME.DecisionApprover", "description": "Decision Approver" }
+  ],
+  "attributes": [
+    { "name": "org", "description": "Organisation of the user", "valueType": "string" }
+  ],
+  "role-templates": [
+    { "name": "IncidentCoordinator", "scope-references": ["$XSAPPNAME.IncidentCoordinator"], "attribute-references": ["org"] },
+    { "name": "CableOwner", "scope-references": ["$XSAPPNAME.CableOwner"], "attribute-references": ["org"] },
+    { "name": "VesselOperator", "scope-references": ["$XSAPPNAME.VesselOperator"], "attribute-references": ["org"] },
+    { "name": "InventoryManager", "scope-references": ["$XSAPPNAME.InventoryManager"], "attribute-references": ["org"] },
+    { "name": "PortCoordinator", "scope-references": ["$XSAPPNAME.PortCoordinator"], "attribute-references": ["org"] },
+    { "name": "PermitCoordinator", "scope-references": ["$XSAPPNAME.PermitCoordinator"], "attribute-references": ["org"] },
+    { "name": "DecisionApprover", "scope-references": ["$XSAPPNAME.DecisionApprover"], "attribute-references": ["org"] }
+  ],
+  "role-collections": [
+    { "name": "CableGuard_IncidentCoordinator", "role-template-references": ["$XSAPPNAME.IncidentCoordinator"] },
+    { "name": "CableGuard_CableOwner", "role-template-references": ["$XSAPPNAME.CableOwner"] },
+    { "name": "CableGuard_VesselOperator", "role-template-references": ["$XSAPPNAME.VesselOperator"] },
+    { "name": "CableGuard_InventoryManager", "role-template-references": ["$XSAPPNAME.InventoryManager"] },
+    { "name": "CableGuard_PortCoordinator", "role-template-references": ["$XSAPPNAME.PortCoordinator"] },
+    { "name": "CableGuard_PermitCoordinator", "role-template-references": ["$XSAPPNAME.PermitCoordinator"] },
+    { "name": "CableGuard_DecisionApprover", "role-template-references": ["$XSAPPNAME.DecisionApprover"] }
+  ]
+}
